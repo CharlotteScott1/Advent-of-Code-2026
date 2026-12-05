@@ -6,7 +6,7 @@
 #include <map>
 using namespace std;
 
-// Find and multiply the three most common ids
+// count squares of hashes
 int main()
 {
     
@@ -34,7 +34,7 @@ int main()
                             count++;
                         }
                         
-                    }
+                    
                 }
             }
         }

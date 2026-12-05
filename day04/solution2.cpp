@@ -6,7 +6,8 @@
 #include <map>
 using namespace std;
 
-// Find and multiply the three most common ids
+// Find shortest string which can be repeated to make up the input when '?' can be anything
+
 int main()
 {
     map<string, int> ids;
